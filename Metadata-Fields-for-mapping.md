@@ -19,32 +19,150 @@
 
 ## Object
 
+```yml
+field_alternative_title:
+  'dcterms:alternative'
+
+field_edtf_date:
+  'dcterms:date' # EDTF Converted to dateIso8601
+
+field_edtf_date_created:
+  'dcterms:created' # EDTF Converted to dateIso8601
+
+field_edtf_date_issued:
+  'dcterms:issued' # EDTF Converted to dateIso8601
+
+field_description:
+  'dcterms:description'
+
+field_extent:
+  'dcterms:extent'
+
+field_identifier:
+  'dcterms:identifier'
+
+field_member_of:
+  'pcdm:memberOf'
+  mapping_type: rel
+
+field_resource_type:
+  'dcterms:type'
+  mapping_type: rel
+
+field_rights:
+  'dcterms:rights'
+
+field_subject:
+  'dcterms:subject'
+  mapping_type: rel
+
+field_language:
+  'dcterms:language'
+
+field_genre:
+  'dcterms:type'
+
+field_physical_form:
+  'dcterms:format'
+
+field_edition:
+  'rdau:P60329'
+
+field_place_published:
+  'relators:pup'
+
+field_table_of_contents:
+  'dcterms:tableOfContents'
+
+field_dewey_classification:
+  'dcterms:subject'
+
+field_lcc_classification:
+  'dcterms:subject'
+
+field_subjects_name:
+  'dcterms:subject'
+
+field_temporal_subject:
+  'dcterms:temporal'
+
+field_geographic_subject:
+  'dcterms:spatial'
+
+field_isbn:
+  'dbpedia:isbn'
+
+field_oclc_number:
+  'dbpedia:oclc'
+
+field_local_identifier:
+  'dcterms:identifier'
+
+field_note:
+  'skos:note'
+
+field_weight:
+  'co:index'
+
+title:
+  'dcterms:title'
+```
+
 ## Person
 
 ```yml
-  name:
-    properties:
-      - 'schema:name'
-  description:
-    properties:
-      - 'schema:description'
-  field_person_alternate_names:
-    properties:
-      - 'schema:alternateName'
-  field_authority_link:
-    properties:
-      - 'schema:sameAs'
-  field_cat_date_begin:
-    properties:
-      - 'schema:birthDate'
-  field_cat_date_end:
-    properties:
-      - 'schema:deathDate'
-  changed:
-    properties:
-      - 'schema:dateModified'
-    datatype_callback:
-      callable: 'Drupal\rdf\CommonDataConverter::dateIso8601Value'
+name:
+'schema:name'
+
+description:
+'schema:description'
+
+field_person_alternate_names:
+'schema:alternateName'
+
+field_authority_link:
+'schema:sameAs'
+
+field_cat_date_begin:
+'schema:birthDate'
+
+field_cat_date_end:
+'schema:deathDate'
+
+changed:
+'schema:dateModified' # EDTF Converted to dateIso8601
 ```
 
 ## Subject
+
+```yml
+name:
+  'schema:name'
+
+description:
+  'schema:description'
+
+field_authority_link:
+  'schema:sameAs'
+```
+
+## Extended Subject to include **Source Authorities**
+```yml
+name:
+  'schema:name'
+
+description:
+  'schema:description'
+
+field_authority_link:
+  'schema:sameAs'
+
+field_authority_link/title:
+  'subject'
+
+field_authority_link/source:
+  'subject_authority'
+
+field_authority_link/uri:
+  'subject_uri'
+```
