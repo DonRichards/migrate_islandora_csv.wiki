@@ -17,6 +17,9 @@
 | lcgft        	| Library of Congress Genre/Form Terms                                              	|
 | other        	| Other                                                                             	|
 
+
+Each of these are categories of metadata. There are several; Objects, subjects, person, geolocations, subjects, etc. Here's a breakdown of each (roughly) and how to modify using the GUI (**NO TERMINAL**).
+
 ## Object
 
 ```yml
