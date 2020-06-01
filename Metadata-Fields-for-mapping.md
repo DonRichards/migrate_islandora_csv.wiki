@@ -120,6 +120,24 @@ description:
 field_person_alternate_names:
 'schema:alternateName'
 
+field_person_preferred_name/title
+'Not sure' # Mrs.
+
+field_person_preferred_name/given
+'Not sure' # Virginia
+
+field_person_preferred_name/middle
+'Not sure' # Pearl
+
+field_person_preferred_name/family
+'Not sure' # Moore
+
+field_person_preferred_name/generational
+'Not sure' # Jr/Sr.
+
+field_person_preferred_name/Credentials
+'Not sure' # 
+
 field_authority_link:
 'schema:sameAs'
 
@@ -128,9 +146,6 @@ field_cat_date_begin:
 
 field_cat_date_end:
 'schema:deathDate'
-
-changed:
-'schema:dateModified' # EDTF Converted to dateIso8601
 ```
 
 ## Subject
@@ -166,3 +181,8 @@ field_authority_link/source:
 field_authority_link/uri:
   'subject_uri'
 ```
+### CSV needed
+
+| subject             	| subject_authority 	| subject_uri                                       	|
+|---------------------	|-------------------	|---------------------------------------------------	|
+| "Gardens, American" 	| lcsh              	| http://id.loc.gov/authorities/subjects/sh85053123 	|
