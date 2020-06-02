@@ -18,7 +18,7 @@
 | other        	| Other                                                                             	|
 
 
-Each of these are categories of metadata. There are several; Objects, subjects, person, geolocations, subjects, etc. Here's a breakdown of each (roughly) and how to modify using the GUI (**NO TERMINAL**).
+Each of these are categories of metadata. There are several; Objects, subjects, person, geolocations, subjects, etc. Here's a breakdown of each (roughly) and how to modify using the GUI (**NO TERMINAL**). API options below.
 
 ## Object
 
@@ -224,3 +224,10 @@ Now verify it saved the configuration by going back to the "Export a single conf
 Next, ingest an Islandora repository object and add `?_format=jsonld` to the end of the node's URL (ie. http://localhost:8000/node/10664?_format=jsonld)
 
 <img width="744" alt="Screen Shot 2020-06-01 at 4 13 13 PM" src="https://user-images.githubusercontent.com/2738244/83450342-1157d180-a423-11ea-9c52-267924a20eb2.png">
+
+---
+
+## REST API
+The pattern of using ?_format= to get a different representation of content is provided by the RESTful Web Services (rest) module. It allows other services to interact with Drupal entities through HTTP requests (GET, POST, PATCH, and DELETE). Which operations are allowed, and with what formats (such as xml, json, and jsonld) is configured at admin/config/services/rest/. Note that only jsonld uses RDF mappings; the json and xml formats expose a structured object based on how Drupal sees the entity. Access to these alternate formats throught the REST API corresponds to permissions on the entity, so anyone with access content permission can view the JSON-LD version of that content. This is new as of [Drupal 8.2]](https://www.drupal.org/docs/8/api/restful-web-services-api/restful-web-services-api-overview#practical).
+
+For more information on interacting with Drupal entities via REST requests, see [An Introduction to RESTful Web Services in Drupal 8](https://drupalize.me/blog/201401/introduction-restful-web-services-drupal-8). To get a full length breakdown of this go to Islandora documentation on [RDF Generation](https://github.com/Islandora/documentation/blob/master/docs/islandora/rdf-mapping.md)
