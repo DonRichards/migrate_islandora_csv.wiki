@@ -5,7 +5,8 @@ Solr's index is called an "**inverted index**" because it inverts a page-centric
 
 In Solr, a Document is the unit of search and index. But in simple terms "_In database terminology, a Document corresponds to a table row, and a Field corresponds to a table column._"
 
-## synonyms, stop words and 
+## Fields, filters, tokenizers
+...
 
 ## Random Stuff
 Locate IP of solr server 
